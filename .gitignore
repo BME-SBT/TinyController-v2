@@ -1,0 +1,69 @@
+# ===========================================
+# KiCad projekt .gitignore (KiCad 6/7/8/9)
+# ===========================================
+
+# --- Biztonsági mentések és ideiglenes fájlok ---
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+*.sch-bak
+*~
+_autosave-*
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+fp-info-cache
+*.lck
+
+# --- Lokális, felhasználónként eltérő beállítások ---
+*.kicad_prl
+
+# --- Netlist és egyéb generált fájlok ---
+*.net
+*.dsn
+*.ses
+*.cmp
+
+# --- Régi KiCad (5.x) cache fájlok ---
+*-cache.lib
+*-rescue.lib
+*-rescue.dcm
+
+# --- Exportált gyártási fájlok ---
+# A gyártási csomagot (Gerber, fúrás, pick&place) Release-ként érdemes kiadni,
+# nem a repóba commitolni. Ha mégis kell, töröld ezeket a sorokat.
+*.gbr
+*.gbrjob
+*.drl
+*.gtl
+*.gbl
+*.gto
+*.gbo
+*.gts
+*.gbs
+*.gtp
+*.gbp
+*.gm1
+*.gko
+*.pos
+gerber/
+gerbers/
+production/
+fab/
+
+# --- DRC / ERC riportok ---
+*.rpt
+
+# --- Python / pluginek (pl. KiBot, InteractiveHtmlBom) ---
+__pycache__/
+*.pyc
+.venv/
+
+# --- Operációs rendszer és szerkesztő ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

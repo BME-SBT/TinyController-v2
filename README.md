@@ -6,11 +6,12 @@
 
 _Short description of the project: what the board does, where it sits in the boat, and its main functions._
 
+
 ### Key features
 
-- _Microcontroller:_
+- _Microcontroller:_ ATtiny3226 
 - _Power supply:_
-- _Communication (e.g. CAN):_
+- _Communication (e.g. CAN):_ UART and CAN (from SPI and USART)
 - _Connectors / interfaces:_
 
 ## Repository structure
@@ -23,7 +24,7 @@ TinyController-v2/
 
 ## Usage
 
-- KiCad version: _(e.g. 9.0)_
+- KiCad version: 10.0
 - Open the project: `TinyController-v2.kicad_pro`
 - Manufacturing files: see the [Releases](../../releases) page
 
@@ -31,7 +32,7 @@ TinyController-v2/
 
 | Name | GitHub |
 |------|--------|
-| _Name_ | _@username_ |
+| Adil Omirzak| @omrzkdl |
 | _Name_ | _@username_ |
 
 ## Supervisor

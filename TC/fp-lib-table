@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "ISO1042DWVR") (type "KiCad") (uri "${KIPRJMOD}/LIB_ISO1042DWVR/ISO1042DWVR/KiCad") (options "") (descr ""))
+)
